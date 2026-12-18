@@ -1,0 +1,16 @@
+{
+  "workflow": {
+    "research": true,
+    "ui_phase": false
+  },
+  "runs": {
+    "mode": "worktrees",
+    "dir": "02-worktrees"
+  },
+  "github": {
+    "mirror": true,
+    "host": "github.com",
+    "account": "progressEdd",
+    "repo": "progressEdd/touchstone"
+  }
+}

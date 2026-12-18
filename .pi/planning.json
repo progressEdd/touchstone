@@ -1,0 +1,8 @@
+{
+  "models": {
+    "researcher": "glm-5.3-flash",
+    "planner": "glm-5.4",
+    "verifier": "glm-5.4",
+    "executor": "glm-5.3-flash"
+  }
+}
