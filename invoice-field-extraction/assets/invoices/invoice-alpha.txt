@@ -1,0 +1,31 @@
+INVOICE
+
+Invoice Number: INV-2026-0142
+Issue Date: 2026-01-14
+Due Date: 2026-02-13
+
+From:
+  Northwind Traders Ltd.
+  42 Harbour Road
+  Bristol BS1 4RN
+  United Kingdom
+  VAT: GB 294 1183 22
+
+Bill To:
+  Acme Manufacturing GmbH
+  Industriestrasse 9
+  60311 Frankfurt am Main
+  Germany
+
+Description                          Qty   Unit Price    Total
+-----------------------------------------------------------------
+Markdown-to-HTML render service      3     450.00        1350.00
+Static site deployment (Jan)         1     120.00         120.00
+Support retainer (tier 1)            1     300.00         300.00
+-----------------------------------------------------------------
+Subtotal                                                 1770.00
+Tax (VAT 19%)                                             336.30
+Total due                                                2106.30
+
+Currency: EUR
+Payment terms: Net 30
