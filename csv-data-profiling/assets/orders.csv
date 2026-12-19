@@ -1,0 +1,13 @@
+order_id,customer_id,order_date,amount,status,customer_email
+ORD-001,C-101,2026-01-03,1240.50,SHIPPED,ann@example.com
+ord002,c101,01/15/2026,89.99,shipped,Ben@example.com
+ORD_003,C-103,3 Jan 2026,"$1,240.50",Pending,carla@example.com
+  ORD-004,C-104,2026-01-18,,SHIPPED,dev@example.com
+ORD005,C-105,2026-01-20,220,pending,eli@example.com
+ORD-006,c106,2026-01-21,54.20,Shipped,fay@example.com
+ORD-007,C-107,2026-01-22,318.00,SHIPPED,gus@example.com
+ORD-007,C-107,2026-01-22,318.00,SHIPPED,gus@example.com
+ORD-008, C-108 ,2026-01-25,1240.50,SHIPPED,hal@example.com
+ORD-009,C-999,2026-01-26,75.00,SHIPPED,ivy@example.com
+ORD-010,C-110,2026-02-02,412.75,PENDING,jon@example.com
+ORD-011,C-101,2026-02-03,59.90,shipped,ann@example.com

@@ -1,0 +1,11 @@
+customer_id,customer_name,customer_email,signup_date,country
+C-101,Acme Manufacturing GmbH,ann@example.com,2025-11-02,DE
+c102,  Acme Manufacturing GmbH ,ben@example.com,15 Dec 2025,DE
+C-103,Carla Textiles,carla@example.com,2026-01-04,NL
+C-104,Devon Drilling,dev@example.com,2026-01-09,UK
+C-105,Eli Optics,eli@example.com,2026-01-12,DE
+c106,Fay Foods,fay@example.com,2026-01-15,NL
+C-107,Gus Logistics,gus@example.com,2026-01-19,DE
+C-108,Hal Timber,hal@example.com,2026-01-24,SE
+C-110,Jon Ceramics,jon@example.com,2026-02-01,DE
+C-112,Mona Marina,mona@example.com,2026-02-05,DK
