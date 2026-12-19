@@ -1,0 +1,16 @@
+# Assay worktrees (test runs live here; never tracked)
+02-worktrees/
+
+# Environment / secrets
+.env
+.env.*
+!.env.sample
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+.idea/
+.vscode/
+*.swp
