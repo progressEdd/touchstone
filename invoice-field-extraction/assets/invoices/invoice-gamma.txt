@@ -1,0 +1,22 @@
+I N V O I C E
+
+Invoice no.. GS-88120        Issue date: 2026-01-16      Due: 15|02|2026
+
+From : Gilded  Gate  Consulting
+  12 Old Mill Lane
+  Leeds  LS1 3XX
+
+To: Acme Manufacturing GmbH,  Industriestrasse 9, Frankfurt
+
+  Description                                   Qty  Unit      Line
+  API integration review                           8  95.00    760.00
+  Performance audit and
+  remediation plan                                 1  400.00   400.00
+  On-call support  (weekend)                       2  150.00   300.00
+
+  Subtotal                                                    1460.00
+  VAT 20%                                                      292.00
+  Total                                                        1752.00
+
+Say Total: One thousand seven hundred fifty-two euros and zero cents
+Currency: EUR

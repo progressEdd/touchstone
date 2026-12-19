@@ -1,0 +1,71 @@
+{
+  "schema": {
+    "invoice_number": "string",
+    "vendor": "string",
+    "issue_date": "string (ISO 8601 date)",
+    "due_date": "string (ISO 8601 date)",
+    "currency": "string (ISO 4217)",
+    "line_items": [
+      {
+        "description": "string",
+        "quantity": "number",
+        "unit_price": "number",
+        "line_total": "number"
+      }
+    ],
+    "subtotal": "number",
+    "tax": "number",
+    "tax_label": "string",
+    "total": "number"
+  },
+  "expected": {
+    "invoice-alpha.txt": {
+      "invoice_number": "INV-2026-0142",
+      "vendor": "Northwind Traders Ltd.",
+      "issue_date": "2026-01-14",
+      "due_date": "2026-02-13",
+      "currency": "EUR",
+      "line_items": [
+        { "description": "Markdown-to-HTML render service", "quantity": 3, "unit_price": 450.00, "line_total": 1350.00 },
+        { "description": "Static site deployment (Jan)", "quantity": 1, "unit_price": 120.00, "line_total": 120.00 },
+        { "description": "Support retainer (tier 1)", "quantity": 1, "unit_price": 300.00, "line_total": 300.00 }
+      ],
+      "subtotal": 1770.00,
+      "tax": 336.30,
+      "tax_label": "VAT 19%",
+      "total": 2106.30
+    },
+    "invoice-beta.txt": {
+      "invoice_number": "B-2026-0037",
+      "vendor": "Quill & Pixel Design Studio",
+      "issue_date": "2026-01-14",
+      "due_date": "2026-02-13",
+      "currency": "EUR",
+      "line_items": [
+        { "description": "Logo refresh concept boards", "quantity": 2, "unit_price": 380.00, "line_total": 760.00 },
+        { "description": "Brand guideline booklet", "quantity": 1, "unit_price": 540.00, "line_total": 540.00 },
+        { "description": "Typography licence (annual)", "quantity": 1, "unit_price": 220.00, "line_total": 220.00 }
+      ],
+      "subtotal": 1520.00,
+      "tax": 288.80,
+      "tax_label": "VAT 19%",
+      "total": 1808.80
+    },
+    "invoice-gamma.txt": {
+      "invoice_number": "GS-88120",
+      "vendor": "Gilded Gate Consulting",
+      "issue_date": "2026-01-16",
+      "due_date": "2026-02-15",
+      "currency": "EUR",
+      "line_items": [
+        { "description": "API integration review", "quantity": 8, "unit_price": 95.00, "line_total": 760.00 },
+        { "description": "Performance audit and remediation plan", "quantity": 1, "unit_price": 400.00, "line_total": 400.00 },
+        { "description": "On-call support (weekend)", "quantity": 2, "unit_price": 150.00, "line_total": 300.00 }
+      ],
+      "subtotal": 1460.00,
+      "tax": 292.00,
+      "tax_label": "VAT 20%",
+      "total": 1752.00
+    }
+  }
+}

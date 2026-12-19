@@ -1,60 +1,59 @@
 # Touchstone
 
-## Background
+A **touchstone** is a standard against which things are tested for quality. This repository is a
+pattern library of common AI use cases, each documented deeply enough to launch and judge a test
+run against different coding harnesses and models — so tool and model choices rest on evidence,
+not vibes.
 
-A **touchstone** is a standard against which things are tested for quality. That's exactly what this repo is: a curated set of **common AI use cases and coding patterns** that I run against different AI coding harnesses and models to see how they perform in practice.
+## The corpus
 
-## Purpose
+This branch is the corpus: one self-contained folder per AI use case at the repo root, each
+holding its `readme.md` and every asset the use case needs. The corpus is one **Open Knowledge
+Format** (OKF) v0.3 bundle — [`index.md`](index.md) declares the bundle; each use-case
+`readme.md` is a concept.
 
-- **Codify common AI use cases/patterns** — each pattern lives in its own branch/worktree so it can be tested in isolation
-- **Test harnesses and models** — run the same patterns through different tools (pi, Cursor, Claude Code, etc.) and different models
-- **Document experiences** — capture what worked, what didn't, and why, so future tool/model choices are grounded in evidence rather than vibes
+## Use cases (reading order)
 
-## Getting Started
+| # | Use case | Folder | In one line |
+|---|----------|--------|-------------|
+| 1 | Invoice Field Extraction | [`invoice-field-extraction/`](invoice-field-extraction/readme.md) | Structured field extraction from unstructured invoices, judged against a target schema |
+| 2 | CSV Data Profiling & Joins | [`csv-data-profiling/`](csv-data-profiling/readme.md) | Profile messy CSV tables and derive a sound, documented join |
+| 3 | RAG over Enterprise Knowledge | [`rag-enterprise-knowledge/`](rag-enterprise-knowledge/readme.md) | Grounded Q&A over a small enterprise corpus and a wiki page |
+| 4 | Fullstack Web App | [`fullstack-web-app/`](fullstack-web-app/readme.md) | Build a fullstack app from a distilled spec, in three testing modes |
 
-This repo uses git submodules to embed other repos. To get started, clone the repository and initialize the submodules:
+Every use-case doc follows the same skeleton — Problem → Task → Inputs → Evaluation criteria —
+so docs compare side-by-side, and reaches reference depth: a harness run can be launched and
+judged from the doc alone.
 
-If you would like a quick one line clone, you can use the following command:
+## The assay convention
+
+A test run of one use case against one harness and model is an **assay**. Each assay gets its
+own branch and worktree:
+
+- **Branch:** `assay/<use-case>/<harness>/<model>` — e.g.
+  `assay/invoice-field-extraction/pi/gpt-4o-mini`
+- **Worktree:** `02-worktrees/<use-case>/<harness>/<model>` — mirroring the branch path
+
+One branch per (use case, harness, model) experiment, nested by use case so `git branch` output
+groups experiments under what is being tested. `assay/` is the touchstone's own trade word for
+testing quality and purity. To start one:
+
 ```bash
-git clone --recurse-submodules https://github.com/progressEdd/touchstone.git
+git worktree add 02-worktrees/<use-case>/<harness>/<model> \
+  -b assay/<use-case>/<harness>/<model> master
 ```
 
-If you have already cloned the repository, you can initialize the submodules with the following commands:
-```bash
-git pull
-git submodule update --init --recursive
-```
+Assay work stays on its assay branch; compare assays through the use-case docs' evaluation
+criteria.
 
-If you only need specific submodules, you can initialize them individually:
-```bash
-# For just the dev-onboarding submodule
-git submodule update --init 01-dev-onboarding
-```
+## Corpus format
 
-## Worktrees
+Use-case docs are Markdown with OKF v0.3 YAML frontmatter (`type`, `title`, `description`,
+`tags`, `generated`; provenance via `sources` where external material is cited). SKOS and SHACL
+were evaluated and ruled out for now — they solve an RDF-graph problem this corpus doesn't have
+(RDF tooling would be overkill); if a graph need ever emerges, they can be generated from the
+frontmatter rather than re-authored.
 
-Each AI use case/pattern gets its own worktree under `02-worktrees/`, which keeps experiments isolated but connected to the same git history. To set them up after cloning:
+## License
 
-```bash
-git worktree add 02-worktrees/00-experiments 00-experiments
-git worktree add 02-worktrees/vibe-coding vibe-coding
-```
-
-See [02-worktrees/README.md](02-worktrees/README.md) for full conventions.
-
-- **00-experiments**: Sandbox environment with `sandbox.ipynb` for LLM exploration and testing
-- **vibe-coding**: Testing AI-assisted "vibe coding" workflows
-
-## shippEdd Skills
-
-This repo embeds the [shippEdd](https://github.com/progressEdd/shippEdd.git) AI coding agent skills as a git subtree at `.agents/skills/shippEdd/`, so they ship with every clone of the template.
-
-To start using the skills, run the onboarding wizard:
-```
-/skill:bootstrap
-```
-
-To pull in the latest shippEdd updates later:
-```bash
-git subtree pull --prefix=.agents/skills/shippEdd https://github.com/progressEdd/shippEdd.git master --squash
-```
+GPL-2.0 — see [LICENSE](LICENSE).
