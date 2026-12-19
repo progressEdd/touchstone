@@ -6,11 +6,11 @@ Touchstone's journey: codify common AI use cases as a documented corpus, run the
 
 ## Next up
 
-**⏭️ 01-ai-use-case-corpus** — settle the corpus documentation format (OKF vs SKOS/SHACL) and document the four seed AI use cases.
+**none — roadmap complete**
 
 ## Phases
 
-- [ ] **Phase 01: ai-use-case-corpus** — settle the corpus format and document the four seed AI use cases (from todos 01–02)
+- [x] **Phase 01: ai-use-case-corpus** — settle the corpus format and document the four seed AI use cases (from todos 01–02)
 
 ## Phase details
 
@@ -37,7 +37,7 @@ Plans:
 
 | Phase | Plans complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 01 `ai-use-case-corpus` | 0/0 | Defining | — |
+| 01 `ai-use-case-corpus` | 7/7 | Shipped | 2026-12-18 |
 
 <!--
 Conventions:
